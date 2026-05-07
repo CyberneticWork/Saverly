@@ -4,9 +4,9 @@
   "description": "PriceWise grocery price comparison API",
   "main": "src/index.js",
   "scripts": {
-    "dev": "nodemon src/index.js",
-    "start": "node src/index.js",
-    "build": "echo 'No build step required'",
+    "dev": "node init && nodemon src/index.js",
+    "start": "node init && node src/index.js",
+    "build": "node init && echo 'No build step required'",
     "ocr:check-external": "node scripts/check-external-ocr.js",
     "ocr:benchmark": "node scripts/ocr-benchmark.js",
     "prisma:generate": "prisma generate",
